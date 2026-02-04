@@ -1,0 +1,7 @@
+node_modules
+.env
+coverage
+.next
+/deploy/secret.yaml
+.gitlab-ci.yml
+deploy
